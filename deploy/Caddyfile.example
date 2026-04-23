@@ -1,0 +1,11 @@
+# Example: Caddy reverse proxy to Next.js with automatic HTTPS.
+# Replace the domain. COOP/COEP align with next.config.ts.
+
+gifmaker.example.com {
+    reverse_proxy 127.0.0.1:3000
+
+    header {
+        Cross-Origin-Opener-Policy "same-origin"
+        Cross-Origin-Embedder-Policy "require-corp"
+    }
+}
